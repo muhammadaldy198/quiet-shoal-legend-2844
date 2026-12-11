@@ -15,5 +15,6 @@ python3 main.py && cat /output/entry.txt
 ## Output
 
 The written line stays under the 140 character gate and reads aloud in one breath.
+The Moon keeps its review to a single sentence, so the naming lands last.
 
 Licensed under the MIT License. See `LICENSE`. SPDX identifiers are in the product files.
