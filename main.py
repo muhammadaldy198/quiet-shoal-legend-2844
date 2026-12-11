@@ -2,7 +2,7 @@
 """One Line: The Moon's Review of Earth.
 
 Writes the survivor one-liner to /output/entry.txt. When Earth's own
-shadow crosses the full Moon it turns copper-red, and Earth names that
+shadow crosses the full Moon it turns copper-red, and Earth gives that
 sheepish naming act. Spoken pass: one breath, no fragment, and the
 name Earth gives is the last word it hears.
 """

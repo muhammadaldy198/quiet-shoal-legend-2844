@@ -12,4 +12,8 @@ One Line: The Moon's Review of Earth. The program writes one line to `/output/en
 python3 main.py && cat /output/entry.txt
 ```
 
+## Output
+
+The written line stays under the 140 character gate and reads aloud in one breath.
+
 Licensed under the MIT License. See `LICENSE`. SPDX identifiers are in the product files.
